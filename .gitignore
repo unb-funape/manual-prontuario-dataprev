@@ -1,19 +1,4 @@
 # ==============================================================================
-# Gemini & AI Assistant
-# ==============================================================================
-.gemini/scratch/
-.gemini/logs/
-.gemini/transcripts/
-.agents/scratch/
-.agents/logs/
-.agents/transcripts/
-*.gemini.json
-
-# Descomente as linhas abaixo caso NÃO deseje versionar as regras e skills no Git:
-# GEMINI.md
-# .agents/
-
-# ==============================================================================
 # Sistema Operacional
 # ==============================================================================
 .DS_Store
